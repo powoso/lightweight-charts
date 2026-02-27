@@ -53,7 +53,9 @@ npm --version    # should print 9.x or later
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/powoso/trading-terminal-demo.git
+git clone https://github.com/powoso/lightweight-charts.git
+cd lightweight-charts
+git checkout claude/trading-terminal-demo-H0F8D
 cd trading-terminal-demo
 
 # 2. Install dependencies
@@ -63,7 +65,7 @@ npm install
 npm run dev
 ```
 
-Vite will print a local URL (typically `http://localhost:5173`). Open it in your browser.
+Vite will print a local URL in the terminal. If port 5173 is busy, it automatically picks the next available one — just check the terminal output for the actual URL and open it in your browser.
 
 ## Usage
 
