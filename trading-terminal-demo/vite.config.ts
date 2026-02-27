@@ -4,6 +4,7 @@ export default defineConfig({
 	base: './',
 	root: '.',
 	server: {
+		port: 4321,
 		strictPort: false,
 	},
 });
